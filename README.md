@@ -10,7 +10,7 @@ The project implements a GAN from scratch using TensorFlow and Keras, trains it 
 
 ## **Methodology**
 
-The core of this project is a Generative Adversarial Network, which consists of two neural networks—a Generator and a Discriminator—pitted against each other in a zero-sum game.
+The core of this project is a Generative Adversarial Network, which consists of two neural networks a Generator and a Discriminator pitted against each other in a zero-sum game.
 
 * **Generator**: This network takes a random noise vector as input and attempts to generate a realistic image. Its goal is to produce images that are indistinguishable from real images.
 * **Discriminator**: This network acts as a binary classifier, taking both real images from the dataset and fake images from the generator as input. Its goal is to correctly identify which images are real and which are fake.
